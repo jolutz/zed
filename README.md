@@ -21,6 +21,8 @@ features:
 
 See [FORK.md](./FORK.md) for build, installation, and maintenance details.
 
+![Zed screenshot](./assets/readme/screenshot.png)
+
 ---
 
 ### Installation
